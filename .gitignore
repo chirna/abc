@@ -1,0 +1,11 @@
+node_modules/
+.env
+form-data/
+auth-data/
+
+# Web Maker: keys, passwords and data of the Local server – never commit these
+Local server/db.env
+Local server/mail.env
+Local server/google.env
+Local server/admins-seed.json
+database/website.db
