@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ccc</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><script>document.documentElement.className+=' js'</script><script>(function(){var r=document.documentElement;function f(){r.style.setProperty('--cw',(r.clientWidth/100)+'px')}f();addEventListener('resize',f);addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(r)})()</script></head><body style="--font:'Poppins';background:#ffffff"><nav class="nav wm-hb" id="b-ecd3a4aa" data-id="ecd3a4aa" style="justify-content:space-between;background-color:#111827;color:#ffffff;position:sticky;--wm-ddbg:#111827;--wm-ddc:#ffffff;"><strong data-el="brand">ccc</strong><button type="button" class="wm-burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button><div class="wm-links wm-l-none wm-ls-medium wm-lw-normal wm-lsep-none"><a data-el="menu:0" href="index.html" data-page-id="p1">Home</a></div></nav>
+<header class="hero" id="b-9f0d88b2" data-id="9f0d88b2" style="text-align:center;background-color:#1e3a8a;color:#ffffff;"><div class="wm-inner"><h1 data-el="title">Welcome to ccc</h1><p data-el="subtitle" style="text-align:center;margin: 0 auto 20px">This is your new multi-page website.</p><div class="wm-btns wm-btns-x" style="justify-content:center"><a data-el="btn:0" class="btn wm-b-solid wm-s-large" style="border-radius:999px" href="about.html" data-page-id="p2">Learn More<span class="wm-ico wm-ico-r" aria-hidden="true">→</span></a></div></div></header>
+<section id="b-8e0b66c5" data-id="8e0b66c5" style="text-align:center;"><div class="wm-inner"><h2 data-el="text">About Us</h2></div></section>
+<section id="b-775b42ea" data-id="775b42ea" style="text-align:center;"><div class="wm-inner"><p data-el="text">We build amazing things.</p></div></section>
+<section id="b-0f3c7aed" data-id="0f3c7aed" style=""><div class="wm-inner"><h2 data-el="title" style="text-align:center">Contact</h2><form class="contact" action="#" method="post" onsubmit="return false" data-wm-guard>
+        <p style="text-align:center;color:#888;font-style:italic">No fields configured. Add some in the editor.</p>
+      </form><div style="text-align:center;"></div></div></section>
+<footer id="b-8e627f3c" data-id="8e627f3c" style="text-align:center;background-color:#111827;color:#9ca3af;"><div class="wm-inner"><span data-el="text" style="display:block">© 2026 ccc. All rights reserved.</span></div></footer><div id="wm-progress"></div><button id="wm-top" aria-label="Back to top">↑</button><script>(function(){var d=document,w=window;
+function typeIt(el){var t=el.innerText;el.style.minHeight=el.offsetHeight+'px';el.style.whiteSpace='pre-wrap';el.textContent='';el.classList.add('typing');var i=0;(function n(){el.textContent=t.slice(0,++i);if(i<t.length)setTimeout(n,45);else el.classList.remove('typing')})()}
+var items=d.querySelectorAll('.rv,.fx-typewriter,.wm-pa[class*="wm-pa-"],.wm-cfx');
+if('IntersectionObserver' in w){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;io.unobserve(el);if(el.classList.contains('rv')||el.classList.contains('wm-pa')||el.classList.contains('wm-cfx'))el.classList.add('show');if(el.classList.contains('fx-typewriter'))typeIt(el)})},{threshold:.15});items.forEach(function(el){if(el.offsetHeight===0||el.closest('.wm-ov,.wm-cart-pop,[data-cart]')){el.classList.add('show');return}io.observe(el)})}
+else{items.forEach(function(el){el.classList.add('show')})}
+setTimeout(function(){items.forEach(function(el){if(!el.classList.contains('show')&&(el.classList.contains('rv')||el.classList.contains('wm-cfx'))&&el.getBoundingClientRect().top<w.innerHeight)el.classList.add('show')})},1200);
+var nav=d.querySelector('.nav'),bar=d.getElementById('wm-progress'),top=d.getElementById('wm-top');
+function onS(){var y=w.pageYOffset,h=d.documentElement.scrollHeight-w.innerHeight;if(nav)nav.classList.toggle('scrolled',y>40);if(bar)bar.style.width=(h>0?y/h*100:0)+'%';if(top)top.classList.toggle('show',y>400)}
+w.addEventListener('scroll',onS,{passive:true});onS();
+if(top)top.onclick=function(){w.scrollTo({top:0,behavior:'smooth'})};
+})()</script><script>
+      (function() {
+        function closeAll(except) {
+          document.querySelectorAll('.wm-dd.open').forEach(function(d) {
+            if (d === except) return;
+            d.classList.remove('open');
+            var t = d.querySelector('.wm-dd-t'); if (t) t.setAttribute('aria-expanded', 'false');
+          });
+        }
+        function closeNav() {
+          document.querySelectorAll('.nav.wm-open').forEach(function(n) {
+            n.classList.remove('wm-open');
+            var b = n.querySelector('.wm-burger'); if (b) b.setAttribute('aria-expanded', 'false');
+          });
+        }
+        window.addEventListener('resize', function() { if (window.innerWidth > 820) closeNav(); });
+        document.addEventListener('click', function(e) {
+          var bg = e.target.closest('.wm-burger');
+          if (bg) {
+            var nv = bg.closest('.nav'), op = !nv.classList.contains('wm-open');
+            closeNav(); closeAll(null);
+            nv.classList.toggle('wm-open', op);
+            bg.setAttribute('aria-expanded', op ? 'true' : 'false');
+            return;
+          }
+          var t = e.target.closest('.wm-dd-t');
+          if (t && (t.getAttribute('href') || '#') === '#') {
+            e.preventDefault();
+            var dd = t.parentNode, open = !dd.classList.contains('open');
+            closeAll(dd);
+            dd.classList.toggle('open', open);
+            t.setAttribute('aria-expanded', open ? 'true' : 'false');
+            return;
+          }
+          closeAll(null);
+          var a = e.target.closest('a');
+          if (!e.target.closest('.nav') || a) closeNav();
+          var h = a && a.getAttribute('href');
+          if (h && h.length > 1 && h.charAt(0) === '#') {
+            var target = null;
+            try { target = document.querySelector(h); } catch (err) {}
+            if (target) {
+              e.preventDefault();
+              target.scrollIntoView({ behavior: 'smooth' });
+            }
+          }
+        });
+        document.addEventListener('keydown', function(e) { if (e.key === 'Escape') { closeAll(null); closeNav(); } });
+      })();
+    </script><script>(function(){
+var lb=null,list=[],idx=0,arrows=false;
+function fname(u){u=u.split('?')[0].split('#')[0];var n=u.split('/').pop()||'image';try{n=decodeURIComponent(n)}catch(e){}n=n.replace(/[\/:*?"<>|]/g,'').trim()||'image';if(n.lastIndexOf('.')<1)n+='.jpg';return n}
+function save(src){
+var name=fname(src);
+function direct(){var l=document.createElement('a');l.href=src;l.download=name;l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove()}
+if(window.fetch&&window.Blob&&window.URL){fetch(src).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(b){var u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)}).catch(direct)}else direct()}
+document.addEventListener('click',function(e){
+var a=e.target.closest('.wm-img-dl');if(!a)return;
+e.preventDefault();
+var all=a.getAttribute('data-dl-all');
+if(all){all.split('|').forEach(function(u,k){setTimeout(function(){save(u)},k*500)})}else save(a.getAttribute('href'))});
+function build(){
+lb=document.createElement('div');lb.id='wm-lightbox';
+lb.innerHTML='<span class="wm-lb-close">&times;</span><span class="wm-lb-prev" title="Previous">&#10094;</span><img src="" alt="Popup Image"><span class="wm-lb-next" title="Next">&#10095;</span><span class="wm-lb-count"></span><a class="wm-lb-dl" href="#" download title="Download image">&#11015;</a>';
+document.body.appendChild(lb);
+lb.onclick=function(ev){
+if(ev.target.closest('.wm-lb-dl')){ev.preventDefault();save(list[idx].src);return}
+if(ev.target.closest('.wm-lb-prev')){go(-1);return}
+if(ev.target.closest('.wm-lb-next')){go(1);return}
+if(ev.target!==lb.querySelector('img'))lb.classList.remove('show')};
+document.addEventListener('keydown',function(ev){
+if(!lb.classList.contains('show'))return;
+if(ev.key==='Escape')lb.classList.remove('show');
+else if(ev.key==='ArrowLeft')go(-1);
+else if(ev.key==='ArrowRight')go(1)});
+var sx=null;
+lb.addEventListener('touchstart',function(ev){sx=ev.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(ev){if(sx===null)return;var dx=ev.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50)go(dx<0?1:-1)});
+}
+function show(){
+lb.querySelector('img').src=list[idx].src;
+lb.classList.toggle('wm-lb-solo',!arrows);
+lb.classList.toggle('wm-lb-dlon',list[idx].getAttribute('data-dl')==='on');
+lb.querySelector('.wm-lb-count').textContent=(idx+1)+' / '+list.length;
+}
+function go(d){if(!arrows)return;idx=(idx+d+list.length)%list.length;show()}
+document.addEventListener('click',function(e){
+var img=e.target.closest('img[data-lightbox="true"]');
+if(!img)return;
+if(!lb)build();
+var blk=img.closest('[data-id]')||document;
+list=[].slice.call(blk.querySelectorAll('img[data-lightbox="true"]'));
+idx=Math.max(0,list.indexOf(img));
+arrows=img.getAttribute('data-arrows')==='on'&&list.length>1;
+show();lb.classList.add('show');
+});
+})()</script><script>(function formGuardClient(C) {
+    var G = window.__wmGuard = {}, queue = [], loading = false;
+    var api = function () { return C.cp === 'turnstile' ? window.turnstile : window.grecaptcha; };
+    function load(cb) {
+      if (window.__wmCapReady) return cb();
+      queue.push(cb);
+      if (loading) return;
+      loading = true;
+      window.__wmCapLoaded = function () { window.__wmCapReady = true; queue.splice(0).forEach(function (c) { c(); }); };
+      var s = document.createElement('script'); s.async = true; s.defer = true;
+      s.src = C.cp === 'turnstile' ? 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=__wmCapLoaded' : 'https://www.google.com/recaptcha/api.js?render=explicit&onload=__wmCapLoaded';
+      document.head.appendChild(s);
+    }
+    function prep(f) {
+      if (f.__wmg) return; f.__wmg = true;
+      if (C.hp) {
+        var d = document.createElement('div'); d.className = 'wm-guard'; d.setAttribute('aria-hidden', 'true');
+        d.style.cssText = 'position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important';
+        d.innerHTML = '<label>Leave this field empty<input type="text" name="wm_hp" tabindex="-1" autocomplete="off"></label>';
+        f.appendChild(d);
+      }
+      if (C.cp) {
+        var box = document.createElement('div'); box.className = 'wm-guard wm-captcha'; box.style.cssText = 'margin:10px 0;display:flex;justify-content:center';
+        var btn = f.querySelector('button[type=submit],input[type=submit]');
+        if (btn && btn.parentNode) btn.parentNode.insertBefore(box, btn); else f.appendChild(box);
+        load(function () { try { f.__wmw = api().render(box, { sitekey: C.key }); } catch (e) {} });
+      }
+    }
+    function scan() { var l = document.querySelectorAll('form[data-wm-form],form[data-wm-guard]'); for (var i = 0; i < l.length; i++) prep(l[i]); }
+    G.check = function (f) {
+      prep(f);
+      var hp = f.querySelector('input[name=wm_hp]'), tok = '';
+      if (hp && hp.value) return { fake: true };   // a bot filled the hidden field: pretend it worked, send nothing
+      if (C.cp) {
+        try { tok = f.__wmw != null ? api().getResponse(f.__wmw) : ''; } catch (e) {}
+        if (!tok) return { error: 'Please complete the CAPTCHA first.' };
+      }
+      if (C.client && C.rate) {   // online database: the limit can only live in this browser
+        var now = Date.now(), hits = [];
+        try { hits = JSON.parse(localStorage.getItem('wm_sub') || '[]').filter(function (t) { return now - t < 60000; }); } catch (e) {}
+        if (hits.length >= C.rate) return { error: 'Too many submissions. Please wait a minute and try again.' };
+        hits.push(now);
+        try { localStorage.setItem('wm_sub', JSON.stringify(hits)); } catch (e) {}
+      }
+      return { extra: { hp: hp ? hp.value : '', captcha: tok } };
+    };
+    G.done = function (f) { if (C.cp && f.__wmw != null) try { api().reset(f.__wmw); } catch (e) {} };
+    var t;
+    function later() { clearTimeout(t); t = setTimeout(scan, 60); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scan); else scan();
+    if (window.MutationObserver) new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true });
+  })({"hp":true,"cp":"recaptcha","key":"6LeIxAcTAAAAAJcZVRr2lPVHwWiVyGHfEzJrhTbN","rate":0,"client":false})</script></body></html>
