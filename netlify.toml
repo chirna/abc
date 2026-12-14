@@ -1,3 +1,0 @@
-# Web Maker: Netlify settings. The website is plain files: no build step.
-[build]
-  publish = "."
